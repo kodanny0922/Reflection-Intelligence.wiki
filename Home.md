@@ -1,4 +1,4 @@
-### Are We Repeating the Same Mistake with AI — and Is RI the Missing Layer?
+#### Are We Repeating the Same Mistake with AI — and Is RI the Missing Layer?
 
 
 <img src="https://raw.githubusercontent.com/kodanny0922/Reflection-Intelligence/main/images/Mars%20climate%20orbiter%201999.png"
