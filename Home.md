@@ -6,9 +6,6 @@
      alt="AI-generated conceptual visualization inspired by the Mars Climate Orbiter failure" />
 
 *AI-generated conceptual visualization inspired by the Mars Climate Orbiter failure.  
-This silent looping animation illustrates a system reaching a critical boundary without intervention.  
-Not a physical or historical reconstruction.*
-
 
 ---
 
