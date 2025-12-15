@@ -1,9 +1,12 @@
 # Are We Repeating the Same Mistake with AI — and Is RI the Missing Layer?
 
 
-<img src="https://raw.githubusercontent.com/kodanny0922/Reflection-Intelligence/main/images/Mars%20climate%20orbiter%201999.png"
-     alt="AI-generated illustration inspired by the Mars Climate Orbiter mission"
-     width="200" />
+[![AI-generated conceptual visualization](https://raw.githubusercontent.com/kodanny0922/Reflection-Intelligence/main/images/Mars%20climate%20orbiter%201999.png)]
+(https://raw.githubusercontent.com/kodanny0922/Reflection-Intelligence/main/video/mars1999.mp4)
+
+*AI-generated conceptual visualization inspired by the Mars Climate Orbiter failure.  
+This silent 3–5 second video illustrates a system reaching a critical boundary without intervention.  
+Not a physical or historical reconstruction.*
 
 *AI-generated illustration inspired by the 1999 Mars Climate Orbiter mission.  
 Not an official NASA image.*
