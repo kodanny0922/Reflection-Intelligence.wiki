@@ -2,7 +2,7 @@
 
 
 <img src="https://raw.githubusercontent.com/kodanny0922/Reflection-Intelligence/main/gif/mars1999.gif"
-     width="700"
+     width="350"
      alt="AI-generated conceptual visualization inspired by the Mars Climate Orbiter failure" />
 
 *AI-generated conceptual visualization inspired by the Mars Climate Orbiter failure.  
